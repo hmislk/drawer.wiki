@@ -1,7 +1,3 @@
-Certainly. Below is a complete, repeatable **GitHub Wiki page draft** with full scripts and steps, based on our previous conversations:
-
----
-
 # 🚀 Partitioning Large MySQL Tables with Full Migration and Index Restoration
 
 This guide explains how to safely partition a large MySQL table (such as `BILL`) by year while preserving all necessary columns, ensuring your JPA/JSF application continues to function without modification. This method avoids foreign key constraints, which are unsupported in partitioned tables, but retains all foreign key **ID columns**.
@@ -231,6 +227,3 @@ DROP TABLE BILL_old;
 DROP TABLE BILL_backup_old;
 ```
 
----
-
-Would you like me to continue and complete this as a **Markdown file** for direct upload?
